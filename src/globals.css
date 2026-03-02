@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-luxury-black text-luxury-white font-sans overflow-x-hidden;
+  font-feature-settings: "kern" 1;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  @apply font-serif font-bold;
+  letter-spacing: -0.02em;
+}
+
+h1 {
+  @apply text-5xl md:text-7xl leading-tight;
+}
+
+h2 {
+  @apply text-4xl md:text-5xl leading-tight;
+}
+
+h3 {
+  @apply text-2xl md:text-3xl;
+}
+
+.btn-primary {
+  @apply px-8 py-3 bg-luxury-gold text-luxury-black font-semibold rounded-none transition-all duration-300 hover:shadow-luxury hover:scale-105 uppercase tracking-widest;
+}
+
+.btn-secondary {
+  @apply px-8 py-3 border-2 border-luxury-gold text-luxury-gold font-semibold rounded-none transition-all duration-300 hover:bg-luxury-gold hover:text-luxury-black uppercase tracking-widest;
+}
+
+.btn-dark {
+  @apply px-8 py-3 bg-luxury-dark border-2 border-luxury-gold text-luxury-gold font-semibold rounded-none transition-all duration-300 hover:bg-luxury-gold hover:text-luxury-black uppercase tracking-widest;
+}
+
+.section-title {
+  @apply text-4xl md:text-5xl font-serif font-bold text-luxury-gold mb-4;
+}
+
+.glass-effect {
+  @apply bg-white/5 backdrop-blur-md border border-white/10 rounded-lg;
+}
+
+.card-hover {
+  @apply transition-all duration-300 hover:shadow-luxury-hover hover:-translate-y-2;
+}
+
+.gradient-text {
+  @apply bg-gradient-to-r from-luxury-gold to-yellow-300 bg-clip-text text-transparent;
+}
+
+/* Scrollbar Styling */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-luxury-dark;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-luxury-gold rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-yellow-300;
+}
